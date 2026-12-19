@@ -37,13 +37,13 @@ Compatible with any [Agent Skills](https://agentskills.io/specification)-complia
 
 ```bash
 # Interactive install (project-level)
-npx skills add <owner>/<repo>
+npx skills add lovingsir123/anti-rabbit-hole
 
 # Target this skill directly and install globally
-npx skills add <owner>/<repo> --skill anti-rabbit-hole -g
+npx skills add lovingsir123/anti-rabbit-hole --skill anti-rabbit-hole -g
 
 # Target specific agents
-npx skills add <owner>/<repo> --skill anti-rabbit-hole --agent claude-code cursor
+npx skills add lovingsir123/anti-rabbit-hole --skill anti-rabbit-hole --agent claude-code cursor
 ```
 
 ### Manual Installation
